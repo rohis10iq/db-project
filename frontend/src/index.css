@@ -1,0 +1,31 @@
+/* Tailwind layers plus custom background styling. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    color: #10172a;
+    background-image:
+      radial-gradient(circle at top, rgba(216, 227, 231, 0.8), transparent 55%),
+      radial-gradient(circle at 15% 20%, rgba(239, 107, 77, 0.15), transparent 45%),
+      linear-gradient(180deg, #f7f3ef 0%, #ffffff 55%, #d8e3e7 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply rounded-3xl border border-ink/10 bg-white/80 shadow-soft;
+  }
+}
