@@ -1,5 +1,44 @@
 # Career Counseling Platform (DB Lab)
 
+## Project Info
+
+- Group Number: 8
+- Group Members: Rohail Iqbal (22P-9224), Afeen Ali (22P-0504)
+- Project Title: Career Counseling Platform
+- Short Description: A simple, explainable database project that simulates career counseling for CS/IT students using a fixed question bank and rule-based scoring.
+- GitHub Repository: https://github.com/rohis10iq/db-project.git
+
+## Technologies Used
+
+- React + Tailwind CSS (frontend)
+- Node.js + Express (backend)
+- SQLite (database)
+
+## Installation and Run Steps
+
+### 1) Backend
+
+```bash
+cd backend
+npm install
+npm start
+```
+
+Backend runs at `http://localhost:3001`.
+Database file is created at `backend/data/career.db`.
+
+### 2) Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend runs at `http://localhost:5173`.
+
+---
+
 This is a simple, explainable database project that simulates career counseling for CS/IT students. It uses a fixed question bank (24 questions) and maps answers to a limited set of career fields. The purpose is to demonstrate database design, CRUD operations, and basic query logic without advanced AI.
 
 ## 1) Project Goals
@@ -154,30 +193,7 @@ Body:
 
 Everything is stored in SQLite and fetched through the API.
 
-## 7) Local Setup
-
-### Backend
-
-```bash
-cd backend
-npm install
-npm start
-```
-
-Backend runs at `http://localhost:3001`.
-Database file is created at `backend/data/career.db`.
-
-### Frontend
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Frontend runs at `http://localhost:5173`.
-
-## 8) Environment Variables
+## 7) Environment Variables
 
 To change the API base URL in production:
 
@@ -188,25 +204,25 @@ Example:
 VITE_API_URL=https://your-backend.azurewebsites.net
 ```
 
-## 9) Notes About Simulated AI
+## 8) Notes About Simulated AI
 
 - There are no ML models.
 - The “AI” is a simple rule-based scoring system.
 - This makes the logic easy to explain and matches DB lab goals.
 
-## 10) Deployment Notes
+## 9) Deployment Notes
 
 - Backend: Azure App Service (Node.js).
 - Frontend: Azure Static Web Apps.
 - After deploy, set `VITE_API_URL` to the backend URL.
 
-## 11) Common Issues
+## 10) Common Issues
 
 - If `npm start` fails at root: run it inside `backend` or use `npm --prefix backend start`.
 - If frontend cannot connect: confirm backend is running and `VITE_API_URL` is correct.
 - If no questions appear: delete `backend/data/career.db` and restart backend to reseed.
 
-## 12) Future Enhancements (Optional)
+## 11) Future Enhancements (Optional)
 
 - Add admin screen for managing questions.
 - Add weighted scoring for stronger preferences.
